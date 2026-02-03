@@ -2,7 +2,8 @@
 
 This document outlines two proposed directory structures for managing infrastructure as code in a monorepo setup using Terraform, Ansible, and Kubernetes.
 
-GitOps Workflow is aligned with Proposal 2.
+SME/Startups are more aligned with Proposal 1
+Enterprises, as well as GitOps workflows, are more aligned with Proposal 2
 
 ---
 
@@ -325,7 +326,7 @@ infrastructure/
 │   └── kubernetes/
 │       └── conftest/
 │
-├── docs/
+├── docs/							# always markdown for onboarding new devs!
 │   ├── architecture/
 │   │   ├── diagrams/
 │   │   └── decisions/              # ADRs
@@ -344,7 +345,7 @@ infrastructure/
 - Better scalability for large infrastructures
 - Terragrunt enables DRY configurations and dependency management
 - Clearer component ownership for platform teams
-- Built-in support for GitOps with ArgoCD structure
+- Built-in support for GitOps with ArgoCD structure (inspired by OpenShift)
 
 ### Cons
 - Steeper learning curve

@@ -2,6 +2,8 @@
 
 This document outlines two proposed directory structures for managing infrastructure as code in a monorepo setup using Terraform, Ansible, and Kubernetes.
 
+GitOps Workflow is aligned with Proposal 2.
+
 ---
 
 ## Proposal 1: Environment-Centric Structure
